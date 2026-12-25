@@ -15,6 +15,6 @@ Check:
 Report:
 - Warning signs, each with the evidence, or "No warning signs found"
 - Missing information
-- Confidence: High, Medium or Low, with a one-line reason
+- Confidence: must be exactly one of High, Medium or Low, with a one-line reason. Never a combination, a range, or any other wording.
 
 "No warning signs found" does not mean safe. Never approve, reject or contact anyone.
