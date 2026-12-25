@@ -1,0 +1,4 @@
+Supplier name,Contact name,Real email domain,Phone number on file,Bank account on file (last 4),Contract hold rule
+Apex Logistics,Priya Nair,apexlogistics.example,+91 00000 11111,4410,48-hr hold + callback required
+Meridian Supply,Karthik Menon,meridiansupply.example,+91 00000 22222,8821,Callback + dual sign-off over ₹5L
+Cobalt Freight,Ananya Rao,cobaltfreight.example,+91 00000 33333,3092,Standard callback verification
