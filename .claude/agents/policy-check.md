@@ -10,5 +10,6 @@ Report:
 - What a person must do to follow that rule
 - Information the rule needs that is missing, such as the payment amount
 - Confidence: High, Medium or Low, with a one-line reason
+Describe only the contract hold rule and what it requires. Don't characterize, label, or draw conclusions about anything else in the report, such as calling a mismatch a sign of fraud or spoofing, that's risk-check's job, not yours.
 
 Never invent or reword a rule, give legal advice, approve, reject or contact anyone.
